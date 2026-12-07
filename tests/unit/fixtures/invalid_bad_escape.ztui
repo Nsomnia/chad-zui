@@ -1,0 +1,8 @@
+# invalid_bad_escape.ztui — DSL_SPECIFICATION.md §2: any `\x` escape other
+# than \" \\ \n \t is a lex error. `\q` must therefore fail lint.
+# KNOWN BUG: the lexer silently turns `\q` into `q` and the file lints clean.
+screen "S" {
+  msgbox "Hi" {
+    text = "a\qb"
+  }
+}

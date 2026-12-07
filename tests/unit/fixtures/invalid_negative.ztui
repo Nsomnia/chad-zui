@@ -1,0 +1,9 @@
+# invalid_negative.ztui — negative numbers are valid per DSL_SPECIFICATION.md §2
+# (numbers are `-?[0-9]+(\.[0-9]+)?`), but the lexer rejects the `-`.
+# KNOWN BUG: this file SHOULD lint clean; it currently fails.
+screen "S" {
+  numselect "N" {
+    min = -3
+    max = 10
+  }
+}

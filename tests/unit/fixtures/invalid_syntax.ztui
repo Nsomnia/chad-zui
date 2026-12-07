@@ -1,0 +1,5 @@
+# invalid_syntax.ztui — the screen block is never closed.
+screen "Broken" {
+  msgbox "Hello" {
+    text = "Hi."
+  }

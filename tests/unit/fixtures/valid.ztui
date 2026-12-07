@@ -1,0 +1,68 @@
+# valid.ztui — exercises every widget type; must lint clean (adapted from docs/DSL_SPECIFICATION.md §11).
+set theme = "dialog_classic"
+set app = "ztui-demo"
+
+screen "Welcome" {
+  msgbox "Hello" {
+    text = "Welcome to the demo wizard."
+  }
+  confirm "Proceed?" {
+    text = "Shall we continue?"
+    yes_label = "Let's go"
+    no_label = "Not yet"
+    var = "proceed"
+    next = "Pick"
+  }
+}
+
+screen "Pick" {
+  choose "Colour" {
+    items = ["red", "green", "blue"]
+    var = "colour"
+  }
+  numselect "Count" {
+    min = 1
+    max = 10
+    step = 1
+    value = 3
+    var = "count"
+  }
+  multiselect "Extras" {
+    items = ["vim", "git", "htop"]
+    min = 0
+    max = 3
+    output_separator = ", "
+    var = "extras"
+  }
+}
+
+screen "Tree" {
+  tree "Layout" {
+    items = ["@", "@home", "@snapshots"]
+    var = "subvol"
+  }
+}
+
+screen "Form" {
+  form "Your details" {
+    fields = ["name|input|Your name|||||", "lto|toggle|Use LTO|1||||"]
+    var = "form"
+  }
+}
+
+screen "Work" {
+  spin "Crunching" {
+    command = "true"
+    text = "Crunching numbers"
+  }
+  gauge "Progress" {
+    text = "Installing packages"
+    percent = 42
+  }
+}
+
+screen "Bye" {
+  msgbox "Done" {
+    text = "All screens complete."
+  }
+}

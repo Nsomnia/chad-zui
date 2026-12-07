@@ -1,0 +1,6 @@
+# invalid_char_limit.ztui — char_limit must be greater than 0.
+screen "S" {
+  input "Name" {
+    char_limit = 0
+  }
+}

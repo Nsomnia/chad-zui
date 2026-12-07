@@ -1,0 +1,6 @@
+# invalid_unterminated.ztui — a string that is never closed is a lex error.
+screen "S" {
+  msgbox "Hi" {
+    text = "unterminated
+  }
+}

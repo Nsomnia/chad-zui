@@ -1,0 +1,7 @@
+# invalid_min_max.ztui — numselect min is greater than max.
+screen "S" {
+  numselect "N" {
+    min = 10
+    max = 1
+  }
+}

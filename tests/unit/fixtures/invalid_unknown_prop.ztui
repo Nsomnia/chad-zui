@@ -1,0 +1,7 @@
+# invalid_unknown_prop.ztui — msgbox has no `frobnicate` property.
+screen "S" {
+  msgbox "Hi" {
+    text = "x"
+    frobnicate = 1
+  }
+}

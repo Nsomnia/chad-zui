@@ -1,0 +1,11 @@
+# invalid_dup_screen.ztui — two screens share one name.
+screen "Same" {
+  msgbox "One" {
+    text = "first"
+  }
+}
+screen "Same" {
+  msgbox "Two" {
+    text = "second"
+  }
+}

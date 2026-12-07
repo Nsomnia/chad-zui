@@ -1,0 +1,7 @@
+# invalid_dangling_next.ztui — next points at a screen that does not exist.
+screen "S" {
+  confirm "Go?" {
+    text = "Go?"
+    next = "Nope"
+  }
+}

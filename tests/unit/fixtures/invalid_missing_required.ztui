@@ -1,0 +1,6 @@
+# invalid_missing_required.ztui — msgbox without its required `text`.
+screen "S" {
+  msgbox "Hi" {
+    title = "No text here"
+  }
+}

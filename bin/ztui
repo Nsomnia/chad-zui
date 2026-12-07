@@ -1,0 +1,19 @@
+#!/usr/bin/env zsh
+# bin/ztui — CHAD-ZUI entrypoint: resolve ZTUI_ROOT, source the bootstrap,
+# hand off to the router. Pure Zsh; no external binaries.
+emulate -L zsh
+setopt localoptions
+
+# Repository root: this script lives in <root>/bin, so two levels up.
+# ${0:A} is the script's absolute, symlink-resolved path.
+ZTUI_ROOT=${${0:A}:h:h}
+export ZTUI_ROOT
+
+source "$ZTUI_ROOT/src/core/bootstrap.zsh" || exit 1
+if (( ! ZTUI_BOOTSTRAP_OK )); then
+  print -u2 "ztui: bootstrap failed (missing modules: ${ZTUI_MISSING_MODULES[*]:-none listed})"
+  exit 1
+fi
+
+ztui_main "$@"
+exit $?

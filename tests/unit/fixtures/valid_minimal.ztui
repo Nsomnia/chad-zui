@@ -1,0 +1,6 @@
+# valid_minimal.ztui — the smallest valid file: one screen, one widget.
+screen "Only" {
+  msgbox "Hello" {
+    text = "Hi."
+  }
+}

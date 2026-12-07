@@ -1,0 +1,6 @@
+# invalid_unknown_widget.ztui — `frobnicate` is not a widget type.
+screen "S" {
+  frobnicate "X" {
+    text = "y"
+  }
+}

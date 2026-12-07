@@ -1,0 +1,7 @@
+# invalid_dup_prop.ztui — the same property twice on one widget.
+screen "S" {
+  msgbox "Hi" {
+    text = "one"
+    text = "two"
+  }
+}

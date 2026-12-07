@@ -1,0 +1,6 @@
+# invalid_empty_list.ztui — multiselect items must not be empty.
+screen "S" {
+  multiselect "Pick" {
+    items = []
+  }
+}

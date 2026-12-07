@@ -1,0 +1,10 @@
+# invalid_hyphen_ident.ztui — hyphenated idents are valid per DSL_SPECIFICATION.md §2
+# (ident is `[A-Za-z_][A-Za-z0-9_-]*`), so `my-prop` should parse and
+# then be flagged as an UNKNOWN PROPERTY, not a lex error.
+# KNOWN BUG: the lexer rejects the `-`, so the file fails to parse.
+screen "S" {
+  msgbox "Hi" {
+    text = "x"
+    my-prop = 1
+  }
+}

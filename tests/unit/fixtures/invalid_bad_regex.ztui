@@ -1,0 +1,6 @@
+# invalid_bad_regex.ztui — validate is not a compilable regex.
+screen "S" {
+  input "Name" {
+    validate = "[unclosed"
+  }
+}

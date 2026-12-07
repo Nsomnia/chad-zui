@@ -1,0 +1,7 @@
+# invalid_unknown_theme.ztui — `nope` is not a known theme preset.
+set theme = "nope"
+screen "S" {
+  msgbox "Hi" {
+    text = "x"
+  }
+}
