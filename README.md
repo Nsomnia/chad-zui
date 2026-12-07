@@ -1,4 +1,4 @@
-# CHAD-TUI
+# CHAD-ZUI
 
 **The Superior Terminal User Interface Framework**
 
